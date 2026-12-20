@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fkvmffortm_jpg.twa",
+      "sha256_cert_fingerprints": ["D0:0F:64:89:A9:AC:AA:F9:7A:77:16:5F:A5:E7:EB:3A:15:CD:94:96:BE:5A:90:C0:28:29:D4:09:36:E0:E1:B9"]
+    }
+  }
+]
